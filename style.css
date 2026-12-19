@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 28px 16px;
+  background: #242424;
+  color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.2s, color 0.2s;
+}
+
+.todo {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 5px 0 11px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 7px;
+}
+
+input {
+  min-width: 0;
+  flex: 1;
+  height: 22px;
+  padding: 0 9px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font-size: 10px;
+}
+
+input:focus {
+  border-color: #7560ff;
+}
+
+input::placeholder {
+  color: #929292;
+}
+
+button {
+  border: 0;
+  border-radius: 4px;
+  background: #6955f5;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.sendButton {
+  height: 22px;
+  padding: 0 8px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.themeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+}
+
+.themeButton img {
+  width: 16px;
+  height: 16px;
+}
+
+.noteList {
+  margin: 0;
+  padding: 0 0 0 61px;
+  list-style: none;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+  gap: 9px;
+  border-bottom: 1px solid #393344;
+}
+
+.note:last-child {
+  border-bottom: 0;
+}
+
+.checkButton {
+  display: flex;
+  flex: 0 0 14px;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 15px;
+  padding: 0;
+  border: 1px solid #7560ff;
+  border-radius: 1px;
+  background: transparent;
+  color: white;
+  font-size: 11px;
+}
+
+.noteText {
+  flex: 1;
+  overflow-wrap: anywhere;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.note.done .noteText {
+  color: #999;
+  text-decoration: line-through;
+  font-weight: 400;
+}
+
+.noteActions {
+  display: flex;
+  gap: 5px;
+}
+
+.noteActions button {
+  width: 12px;
+  height: 18px;
+  padding: 0;
+  background: transparent;
+  color: #aaa;
+  font-size: 11px;
+}
+
+.noteActions button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+body.light {
+  background: #f7f7f7;
+  color: #252525;
+}
+
+body.light input {
+  border-color: #b9b1e9;
+}
+
+body.light .note {
+  border-bottom-color: #ded9ed;
+}
+
+body.light .note.done .noteText {
+  color: #888;
+}
+
+body.light .noteActions button {
+  color: #aaa;
+}
+
+@media (max-width: 420px) {
+  .noteList {
+    padding-left: 45px;
+  }
+}

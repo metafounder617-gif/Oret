@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="todo">
+    <h1>TODO LIST</h1>
+    <form id="noteForm" class="form">
+      <input id="noteInput" type="text" placeholder="Search note..." autocomplete="off">
+      <button class="sendButton" type="submit">SEND</button>
+      <button class="themeButton" id="themeButton" type="button" aria-label="Change theme">
+        <img id="themeIcon" src="./sun.svg" alt="">
+      </button>
+    </form>
+    <ul id="noteList" class="noteList"></ul>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
